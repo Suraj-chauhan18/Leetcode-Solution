@@ -37,6 +37,7 @@ A collection of my LeetCode solutions in Java, covering Data Structures and Algo
 | [0238-product-of-array-except-self](https://github.com/Suraj-chauhan18/Leetcode-Solution/tree/master/0238-product-of-array-except-self) |
 | [0260-single-number-iii](https://github.com/Suraj-chauhan18/Leetcode-Solution/tree/master/0260-single-number-iii) |
 | [0283-move-zeroes](https://github.com/Suraj-chauhan18/Leetcode-Solution/tree/master/0283-move-zeroes) |
+| [0300-longest-increasing-subsequence](https://github.com/Suraj-chauhan18/Leetcode-Solution/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/Suraj-chauhan18/Leetcode-Solution/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/Suraj-chauhan18/Leetcode-Solution/tree/master/0347-top-k-frequent-elements) |
 | [0485-max-consecutive-ones](https://github.com/Suraj-chauhan18/Leetcode-Solution/tree/master/0485-max-consecutive-ones) |
@@ -83,6 +84,7 @@ A collection of my LeetCode solutions in Java, covering Data Structures and Algo
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Suraj-chauhan18/Leetcode-Solution/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Suraj-chauhan18/Leetcode-Solution/tree/master/0035-search-insert-position) |
 | [0162-find-peak-element](https://github.com/Suraj-chauhan18/Leetcode-Solution/tree/master/0162-find-peak-element) |
+| [0300-longest-increasing-subsequence](https://github.com/Suraj-chauhan18/Leetcode-Solution/tree/master/0300-longest-increasing-subsequence) |
 | [0374-guess-number-higher-or-lower](https://github.com/Suraj-chauhan18/Leetcode-Solution/tree/master/0374-guess-number-higher-or-lower) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Suraj-chauhan18/Leetcode-Solution/tree/master/0540-single-element-in-a-sorted-array) |
 | [0713-subarray-product-less-than-k](https://github.com/Suraj-chauhan18/Leetcode-Solution/tree/master/0713-subarray-product-less-than-k) |
@@ -272,6 +274,7 @@ A collection of my LeetCode solutions in Java, covering Data Structures and Algo
 | [0198-house-robber](https://github.com/Suraj-chauhan18/Leetcode-Solution/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Suraj-chauhan18/Leetcode-Solution/tree/master/0213-house-robber-ii) |
 | [0233-number-of-digit-one](https://github.com/Suraj-chauhan18/Leetcode-Solution/tree/master/0233-number-of-digit-one) |
+| [0300-longest-increasing-subsequence](https://github.com/Suraj-chauhan18/Leetcode-Solution/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/Suraj-chauhan18/Leetcode-Solution/tree/master/0322-coin-change) |
 | [0509-fibonacci-number](https://github.com/Suraj-chauhan18/Leetcode-Solution/tree/master/0509-fibonacci-number) |
 | [0518-coin-change-ii](https://github.com/Suraj-chauhan18/Leetcode-Solution/tree/master/0518-coin-change-ii) |
@@ -600,4 +603,8 @@ A collection of my LeetCode solutions in Java, covering Data Structures and Algo
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Suraj-chauhan18/Leetcode-Solution/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Suraj-chauhan18/Leetcode-Solution/tree/master/0142-linked-list-cycle-ii) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0300-longest-increasing-subsequence](https://github.com/Suraj-chauhan18/Leetcode-Solution/tree/master/0300-longest-increasing-subsequence) |
 <!---LeetCode Topics End-->
