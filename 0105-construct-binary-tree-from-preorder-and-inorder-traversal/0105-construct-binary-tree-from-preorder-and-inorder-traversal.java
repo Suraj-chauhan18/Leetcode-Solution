@@ -21,15 +21,15 @@ class Solution {
         for(int i=0;i<inorder.length;i++){
             map.put(inorder[i],i);
         }
-        return fun(inorder,preorder,0,inorder.length-1);
+        return solve(preorder,inorder,0,inorder.length-1);
     }
-    public TreeNode fun(int[]inorder,int[]preorder,int left,int right){
-        if(left>right)  return null;
-        int rootval=preorder[preidx++];
-        TreeNode root=new TreeNode(rootval);
-        int mid=map.get(rootval);
-        root.left=fun(inorder,preorder,left,mid-1);
-        root.right=fun(inorder,preorder,mid+1,right);
-        return root;
+    TreeNode solve(int[] preorder,int[]inorder,int left,int right){
+         if(left>right) return null;
+         int rootval=preorder[preidx++];
+         TreeNode root=new TreeNode(rootval);
+         int mid=map.get(rootval);
+         root.left=solve(preorder,inorder,left,mid-1);
+         root.right=solve(preorder,inorder,mid+1,right);
+         return root;
     }
 }
