@@ -14,22 +14,23 @@
  * }
  */
 class Solution {
-    int preidx;
+    int preidx=0;
     HashMap<Integer,Integer> map=new HashMap<>();
     public TreeNode buildTree(int[] preorder, int[] inorder) {
-        preidx=0;
+        
         for(int i=0;i<inorder.length;i++){
             map.put(inorder[i],i);
         }
         return solve(preorder,inorder,0,inorder.length-1);
+        
     }
-    TreeNode solve(int[] preorder,int[]inorder,int left,int right){
-         if(left>right) return null;
-         int rootval=preorder[preidx++];
-         TreeNode root=new TreeNode(rootval);
-         int mid=map.get(rootval);
-         root.left=solve(preorder,inorder,left,mid-1);
-         root.right=solve(preorder,inorder,mid+1,right);
-         return root;
+      TreeNode solve(int[] preorder,int[] inorder,int left,int right){
+        if(left>right) return null;
+        int rootval=preorder[preidx++];
+        TreeNode root=new TreeNode(rootval);
+        int mid=map.get(rootval);
+        root.left=solve(preorder,inorder,left,mid-1);
+        root.right=solve(preorder,inorder,mid+1,right);
+        return root;
     }
 }
