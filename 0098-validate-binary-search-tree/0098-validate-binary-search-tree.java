@@ -15,7 +15,7 @@
  */
 class Solution {
     public boolean isValidBST(TreeNode root) {
-        List<Integer> list=new ArrayList<>();
+        List<Integer>list=new ArrayList<>();
         solve(root,list);
         for(int i=1;i<list.size();i++){
             if(list.get(i)<=list.get(i-1)){
@@ -23,10 +23,9 @@ class Solution {
             }
         }
         return true;
-        
     }
-    void solve(TreeNode root,List<Integer> list){
-        if(root==null) return;
+       void solve(TreeNode root,List<Integer> list){
+        if(root==null) return ;
         solve(root.left,list);
         list.add(root.val);
         solve(root.right,list);
