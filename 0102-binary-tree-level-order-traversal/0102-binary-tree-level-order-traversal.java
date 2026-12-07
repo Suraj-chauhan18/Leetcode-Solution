@@ -19,7 +19,7 @@ class Solution {
         if(root==null) return list;
         Queue<TreeNode> q=new ArrayDeque<>();
         q.offer(root);
-        while(q.size()>0){
+        while(!q.isEmpty()){
             int size=q.size();
             List<Integer> level=new ArrayList<>();
             for(int i=0;i<size;i++){
@@ -27,7 +27,6 @@ class Solution {
                 level.add(n.val);
                 if(n.left!=null) q.offer(n.left);
                 if(n.right!=null) q.offer(n.right);
-
             }
             list.add(level);
         }
