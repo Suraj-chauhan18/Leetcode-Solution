@@ -19,19 +19,23 @@ class Solution {
         if(root==null) return list;
         Queue<TreeNode> q=new ArrayDeque<>();
         q.offer(root);
-        boolean direction=true;
+        int count=0;
         while(!q.isEmpty()){
             int size=q.size();
             List<Integer> level=new ArrayList<>();
             for(int i=0;i<size;i++){
                 TreeNode n=q.poll();
-                if(!direction) level.addFirst(n.val);
-                if(direction) level.addLast(n.val);
+                level.add(n.val);
                 if(n.left!=null) q.offer(n.left);
                 if(n.right!=null) q.offer(n.right);
             }
+            count++;
+            if(count%2==0){
+                Collections.reverse(level);
+                 list.add(level);
+            }else{
             list.add(level);
-            direction=!direction;
+            }
         }
         return list;
     }
