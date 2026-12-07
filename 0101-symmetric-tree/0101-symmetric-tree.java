@@ -15,11 +15,11 @@
  */
 class Solution {
     public boolean isSymmetric(TreeNode root) {
-      return fun(root.left,root.right);
+        return solve(root.left,root.right);
     }
-    boolean fun(TreeNode p,TreeNode q){
+    boolean solve(TreeNode p,TreeNode q){
         if(p==null && q==null) return true;
-        if(p==null || q==null) return false;
-        return p.val==q.val && fun(p.left,q.right) && fun(p.right,q.left);
+        if(p==null||q==null) return false;
+        return p.val==q.val && solve(p.left,q.right) && solve(p.right,q.left);
     }
 }
